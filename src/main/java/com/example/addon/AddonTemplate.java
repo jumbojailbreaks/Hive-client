@@ -47,3 +47,4 @@ public class AddonTemplate extends MeteorAddon {
         return new GithubRepo("MeteorDevelopment", "meteor-addon-template");
     }
 }
+Modules.get().add(new SpectatorESP());
