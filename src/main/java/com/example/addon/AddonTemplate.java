@@ -27,6 +27,7 @@ public class AddonTemplate extends MeteorAddon {
         // Modules
         Modules.get().add(new ModuleExample());
         Modules.get().add(new SpectatorESP());
+        Modules.get().add(new HiveHud());
 
         // Commands
         Commands.add(new CommandExample());
